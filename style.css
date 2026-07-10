@@ -1,0 +1,41 @@
+
+*{margin:0;
+padding:0;
+}
+nav{
+    display:flex;
+    flex-direction: row;
+    background-color:FFFFFF ;
+    justify-content: space-between;
+    max-width: 750px;
+    margin: auto;
+}
+img{
+    height: 20px;
+    width:20px;
+}
+.dv1{
+    font-size:.6rem ;
+    font-weight: bold;
+    text-decoration-color: 0D1B2A;
+}
+
+.cl1{
+    display:flex;
+list-style:none;
+
+}
+.cl2{
+    display:flex;
+    list-style:none;
+    justify-content: space-around;
+    gap:5px;
+       text-decoration-color: 0D1B2A;
+    
+}
+.btn{
+    background-color: blue;
+    width:70px;
+    height:20px;
+    font-size: .5rem;
+}
