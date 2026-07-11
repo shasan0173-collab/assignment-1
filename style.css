@@ -12,7 +12,6 @@ nav{
    margin:10px;
    padding-left:75px;
     
-
 }
 
 .dv1{
@@ -35,8 +34,6 @@ margin-right: 15px;
     justify-content: space-between;
     gap:5px;
        text-decoration-color: 0D1B2A;
-     
-    
 }
 .button{
     background:#2d5bff;
@@ -56,23 +53,8 @@ margin-right: 15px;
     object-fit:cover;
     display:block;
 }
-    /* Banner Container */
-.banner-container{
-    position: relative;
-    width: 100%;
-}
-
-/* Banner Image */
-.banner{
-    width: 100%;
-    height: 786px;
-    object-fit: cover;
-    display: block;
-}
-
-/* Dark Overlay */
-.banner-container::before{
-    content:"";
+    
+.overlay{
     position:absolute;
     top:0;
     left:0;
@@ -81,7 +63,6 @@ margin-right: 15px;
     background:rgba(0,0,0,0.45);
 }
 
-/* Text on Banner */
 .banner-text{
     position:absolute;
     top:50%;
@@ -93,32 +74,27 @@ margin-right: 15px;
     z-index:2;
 }
 
-/* Heading */
 .banner-text h1{
     font-size:64px;
     margin-bottom:20px;
 }
 
-/* Bold Words */
 .bold{
     font-weight:700;
 }
 
-/* Italic Word */
+
 .italic{
     font-style:italic;
     font-weight:700;
 }
 
-/* Paragraph */
 .banner-text p{
     font-size:18px;
     line-height:1.6;
     max-width:700px;
     margin:0 auto 30px;
 }
-
-/* Register Button */
 .banner-btn{
     background:#2d5bff;
     color:white;
